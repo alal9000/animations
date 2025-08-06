@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    let letters = Array("Hello SwiftUI")
+    let letters = Array("Hello World")
     
     @State private var enabled = false
     @State private var dragAmount = CGSize.zero
